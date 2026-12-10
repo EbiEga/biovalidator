@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
   schedule:
     # GitHub evaluates this in Europe/London, keeping the run at 09:00 local.
-    - cron: '0 9 * * 1-5'
+    - cron: '0 9 * * *'
       timezone: 'Europe/London'
 
 concurrency:
